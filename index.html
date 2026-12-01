@@ -147,24 +147,27 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:2px da
     <div class="mt" id="mt"></div><p class="fb" id="mtf"></p></div>
 </section>
 
-<!-- ========== VIDEO ========== -->
-<section id="video" style="padding: 20px; text-align: center;">
-  <h2>🎬 Video Pembelajaran</h2>
-  <p>Yuk, simak video pembelajaran Bagian Tubuh Tumbuhan!</p>
+<!-- ========== HALAMAN VIDEO ========== -->
+<section class="page" id="p-video">
+  <h1 class="c">🎬 Video Pembelajaran</h1>
 
-  <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px;">
+  <div class="card c">
+    <p>Yuk, simak video pembelajaran Bagian Tubuh Tumbuhan!</p>
 
-    <iframe
-      src="https://www.youtube.com/embed/9pqCHccfveE"
-      title="Video Pembelajaran Bagian Tubuh Tumbuhan"
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
+    <div class="vid">
+      <iframe
+        src="https://www.youtube.com/embed/9pqCHccfveE"
+        title="Video Pembelajaran Bagian Tubuh Tumbuhan"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <button class="btn yl" onclick="go('menu')">
+      🏠 Kembali ke Menu Utama
+    </button>
   </div>
-</section><section id="menu-utama" style="text-align:center; padding:20px;">
-  <h2 style="color:#4b8b58; font-size:26px;">
+</section>
 
 <!-- ========== LKPD, KUIS, REFLEKSI, HASIL ========== -->
 <section class="page" id="p-lkpd"></section>
@@ -186,7 +189,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:2px da
 <script>
 /* =================== PENGATURAN: EDIT DI SINI =================== */
 const CONFIG={
-  video:"video tumbuhan.mp4"                     // <- tempel tautan YouTube di antara tanda kutip
+  video:"https://youtu.be/9pqCHccfveE?si=gT_t464PRK1BImFt"                     // <- tempel tautan YouTube di antara tanda kutip
 };
 
 /* ============ MATERI (edit teks fungsi di sini) ============ */
