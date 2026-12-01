@@ -148,13 +148,15 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:2px da
 </section>
 
 <!-- ========== VIDEO ========== -->
-<section class="page c" id="p-video">
-  <h1>🎬 Yuk, Menonton Video Pembelajaran!</h1>
-  <div class="card" id="vbox"></div>
-  <div class="card noprint" style="text-align:left">
-  
-    <button class="btn bl" onclick="setVideo()">VIDEO TUMBUHAN.mp4</button></div>
-</section>
+<div class="video-container">
+  <h2>🎬 Video Pembelajaran</h2>
+  <p>Yuk, saksikan video Petualangan Seru Bagian Tubuh Tumbuhan!</p>
+
+  <video controls playsinline preload="metadata"
+         style="width:100%; max-width:800px; border-radius:15px;">
+    <source src="./video%20tumbuhan.mp4" type="video/mp4">
+  </video>
+</div>
 
 <!-- ========== LKPD, KUIS, REFLEKSI, HASIL ========== -->
 <section class="page" id="p-lkpd"></section>
